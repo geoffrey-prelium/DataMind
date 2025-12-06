@@ -1,0 +1,9 @@
+date,produit,categorie,prix_unitaire,quantite,client_satisfaction
+2023-01-01,Laptop Pro,Électronique,1200,5,4.5
+2023-01-02,Souris Sans Fil,Accessoire,25,50,3.8
+2023-01-03,Clavier Méca,Accessoire,80,10,4.9
+2023-01-03,Écran 4K,Électronique,400,2,2.1
+2023-01-04,Laptop Air,Électronique,900,3,4.8
+2023-01-05,Casque Audio,Audio,150,15,3.5
+2023-01-06,Webcam HD,Accessoire,60,8,4.0
+2023-01-07,Enceinte Bluetooth,Audio,120,20,4.2
